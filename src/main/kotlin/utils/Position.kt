@@ -1,0 +1,20 @@
+package org.example.utils
+
+data class Position(val x: Int, val y: Int) {
+
+    fun withOffset(ox: Int, oy: Int): Position {
+        return Position(
+            x + ox,
+            y + oy
+        )
+    }
+
+    fun withOffset(offset: Pair<Int, Int>): Position {
+        return Position(
+            x + offset.first,
+            y + offset.second
+        )
+    }
+}
+
+data class Cell(val pos: Position, val points: List<Position>)
