@@ -1,7 +1,7 @@
 package org.example
 
-import org.example.days.Day3
+import org.example.days.Day4
 
 fun main() {
-    Day3()
+    Day4()
 }
